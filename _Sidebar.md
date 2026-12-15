@@ -12,3 +12,9 @@
   * [3. Dữ liệu giao thông](Database-Schema#3-nhóm-bảng-dữ-liệu-giao-thông)
   * [4. Quản lý FL Server](Database-Schema#4-nhóm-bảng-quản-lý-máy-chủ-học-liên-kết-fl-server)
   * [5. Huấn luyện học liên kết](Database-Schema#5-nhóm-bảng-huấn-luyện-học-liên-kết)
+* **[Đặc tả Mô-đun Backend (22 mô-đun)](Module-Architecture)**
+  * [1. Định danh & Xác thực](Module-Architecture#1-định-danh-và-xác-thực-5-mô-đun)
+  * [2. Điều phối & Quản lý FL](Module-Architecture#2-điều-phối-và-quản-lý-federated-learning-5-mô-đun)
+  * [3. Giao thông, Bản đồ & Tuyến](Module-Architecture#3-quản-lý-giao-thông-bản-đồ-và-tuyến-đường-8-mô-đun)
+  * [4. Mô-đun Nền tảng & Dùng chung](Module-Architecture#4-mô-đun-nền-tảng-và-dùng-chung-4-mô-đun)
+  * [5. Phối hợp luồng nghiệp vụ](Module-Architecture#5-phối-hợp-giữa-các-cụm-mô-đun)
