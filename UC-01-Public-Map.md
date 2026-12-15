@@ -1,6 +1,6 @@
 # Nhóm chức năng Bản đồ công khai (UC-01 – UC-06)
 
-[← Quay lại Tổng quan Use Case](Use-Case-Overview)
+[← Quay lại Tổng quan Use Case](Home)
 
 ---
 

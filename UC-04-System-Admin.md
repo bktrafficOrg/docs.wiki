@@ -1,6 +1,6 @@
 # Nhóm chức năng Quản trị hệ thống và FL Server (UC-24 – UC-27)
 
-[← Quay lại Tổng quan Use Case](Use-Case-Overview)
+[← Quay lại Tổng quan Use Case](Home)
 
 ---
 

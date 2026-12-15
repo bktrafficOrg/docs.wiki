@@ -1,6 +1,6 @@
 # Nhóm chức năng Tích hợp thiết bị và Huấn luyện (UC-28 – UC-30)
 
-[← Quay lại Tổng quan Use Case](Use-Case-Overview)
+[← Quay lại Tổng quan Use Case](Home)
 
 ---
 

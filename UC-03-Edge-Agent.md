@@ -1,6 +1,6 @@
 # Nhóm chức năng Quản lý Edge Agent (UC-16 – UC-23)
 
-[← Quay lại Tổng quan Use Case](Use-Case-Overview)
+[← Quay lại Tổng quan Use Case](Home)
 
 Cụm chức năng Quản lý Edge Agent bao gồm 8 Use Case độc lập từ `UC-16` đến `UC-23`, phục vụ toàn bộ vòng đời khởi tạo, cấu hình tuyến đường, giám sát, điều khiển và quản lý trạng thái thiết bị biên:
 

@@ -1,6 +1,6 @@
 # Nhóm chức năng Tài khoản, Xác thực và Thanh toán (UC-07 – UC-15)
 
-[← Quay lại Tổng quan Use Case](Use-Case-Overview)
+[← Quay lại Tổng quan Use Case](Home)
 
 ---
 

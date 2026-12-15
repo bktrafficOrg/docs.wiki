@@ -1,6 +1,6 @@
 ### BKTraffic Wiki
 * [Trang chủ](Home)
-* **[Tổng quan Use Case & Tác nhân](Use-Case-Overview)**
+* **[Tổng quan Use Case & Tác nhân](Home)**
   * [1. Bản đồ công khai (UC-01 – UC-06)](UC-01-Public-Map)
   * [2. Tài khoản & Thanh toán (UC-07 – UC-15)](UC-02-Account-Billing)
   * [3. Quản lý Edge Agent (UC-16 – UC-23)](UC-03-Edge-Agent)
